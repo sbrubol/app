@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Diario allenamenti</title>
+<meta name="theme-color" content="#14171c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view"></main>
+<div id="timer" hidden><span id="clock">0:00</span><button data-a="stop">Ferma e salva recupero</button></div>
+<nav>
+<button data-a="tab" data-v="log">Allenamento</button>
+<button data-a="tab" data-v="history">Storico</button>
+<button data-a="tab" data-v="exercises">Esercizi</button>
+<button data-a="tab" data-v="data">Backup</button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+:root{color-scheme:dark;--bg:#14171c;--card:#1e232b;--line:#333b47;--text:#eef1f5;--mute:#9aa5b4;--acc:#c6f135;--bad:#ff7a6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.4 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:calc(12px + env(safe-area-inset-top)) 12px 170px}
+h1{font-size:1.4rem;margin:4px 0 12px}h2{font-size:1.1rem;margin:0 0 8px}
+.card{background:var(--card);border-radius:12px;padding:12px;margin-bottom:12px}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px;min-width:0}
+input,select,textarea{width:100%;margin-bottom:8px}
+button{cursor:pointer;min-height:42px}
+.primary{background:var(--acc);border-color:var(--acc);color:#111;font-weight:600}
+.wide{width:100%;margin-bottom:8px;text-align:left}
+.danger{color:var(--bad)}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.set{display:grid;grid-template-columns:18px repeat(4,1fr) 40px 40px;gap:4px;align-items:center;margin-bottom:6px}
+.set input{margin:0;padding:8px 2px;text-align:center}.set button{padding:4px}
+.head{font-size:.72rem;color:var(--mute);text-align:center}
+.mute{color:var(--mute);font-size:.9rem}
+.up{color:var(--acc)}.down{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 3px;text-align:right}td:first-child,th:first-child{text-align:left}
+svg{width:100%;height:auto}svg text{fill:var(--mute);font-size:11px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;background:none;font-size:.85rem;padding:8px 0}
+nav button.on{color:var(--acc);font-weight:700}
+#timer{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--acc);border-radius:12px;padding:8px 12px}
+#timer[hidden]{display:none}#clock{font-size:1.6rem;font-variant-numeric:tabular-nums}
